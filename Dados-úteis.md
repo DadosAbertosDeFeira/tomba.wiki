@@ -1,3 +1,6 @@
+# Cidades brasileiras
+
+[Lista de Municípios Brasileiros e Informações Adicionais](https://blog.mds.gov.br/redesuas/lista-de-municipios-brasileiros/) (fonte: Rede SUAS)
 
 ## Tipos de logradouro
 
