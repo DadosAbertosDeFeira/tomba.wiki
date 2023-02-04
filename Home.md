@@ -2,3 +2,7 @@
 
 * [Padrão de Registro de Endereços - IBGE](https://biblioteca.ibge.gov.br/visualizacao/livros/liv101639.pdf)
 
+# Visualizadores
+
+* [displaCy Dependency Visualizer](https://demos.explosion.ai/displacy)
+* [displaCy Named Entity Visualizer](https://demos.explosion.ai/displacy-ent)
