@@ -6,3 +6,4 @@
 
 * [displaCy Dependency Visualizer](https://demos.explosion.ai/displacy)
 * [displaCy Named Entity Visualizer](https://demos.explosion.ai/displacy-ent)
+* [spacy Pipeline Visualizer](https://huggingface.co/spaces/spacy/pipeline-visualizer)
