@@ -1,3 +1,9 @@
+# Páginas
+
+* [Dados úteis](https://github.com/DadosAbertosDeFeira/tomba/wiki/Dados-%C3%BAteis)
+
+***
+
 # Literatura recomendada
 
 * [Padrão de Registro de Endereços - IBGE](https://biblioteca.ibge.gov.br/visualizacao/livros/liv101639.pdf)
